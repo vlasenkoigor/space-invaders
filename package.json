@@ -15,7 +15,7 @@
     "babel-preset-env": "^1.7.0",
     "webpack": "^4.39.3",
     "webpack-cli": "^3.3.7",
-    "webpack-dev-server": "^3.8.0"
+    "webpack-dev-server": "^6.2.1"
   },
   "dependencies": {
     "pixi.js": "^5.1.2"
